@@ -29,8 +29,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/sm8150-common/proprietary/system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml \
     vendor/sony/sm8150-common/proprietary/system_ext/etc/permissions/telephonyservice.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/telephonyservice.xml \
     vendor/sony/sm8150-common/proprietary/system_ext/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml \
-    vendor/sony/sm8150-common/proprietary/system_ext/etc/seccomp_policy/wfdservice.policy:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/seccomp_policy/wfdservice.policy \
-    vendor/sony/sm8150-common/proprietary/system_ext/etc/wfdconfigsink.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/wfdconfigsink.xml \
+    vendor/sony/sm8150-common/proprietary/system_ext/etc/seccomp_policy/wfdservice64.policy:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/seccomp_policy/wfdservice64.policy \
     vendor/sony/sm8150-common/proprietary/vendor/camera/CHI08BS1/bokeh_comp.dat:$(TARGET_COPY_OUT_VENDOR)/camera/CHI08BS1/bokeh_comp.dat \
     vendor/sony/sm8150-common/proprietary/vendor/camera/CHI08BS1/color_ctrl.dat:$(TARGET_COPY_OUT_VENDOR)/camera/CHI08BS1/color_ctrl.dat \
     vendor/sony/sm8150-common/proprietary/vendor/camera/CHI08BS1/dataflow.dat:$(TARGET_COPY_OUT_VENDOR)/camera/CHI08BS1/dataflow.dat \
@@ -465,6 +464,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/sm8150-common/proprietary/vendor/etc/iddd_user.conf:$(TARGET_COPY_OUT_VENDOR)/etc/iddd_user.conf \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service-rbs.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.fingerprint@2.1-service-rbs.rc \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/android.hardware.bluetooth@1.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.0-service-qti.rc \
+    vendor/sony/sm8150-common/proprietary/vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/android.hardware.drm@1.3-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.3-service.widevine.rc \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/android.hardware.gnss@2.1-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss@2.1-service-qti.rc \
@@ -507,8 +507,6 @@ PRODUCT_COPY_FILES += \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/vendor.qti.hardware.capabilityconfigstore@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.capabilityconfigstore@1.0-service.rc \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/vendor.qti.hardware.charger_monitor@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.charger_monitor@1.0-service.rc \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/vendor.qti.hardware.dsp@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.dsp@1.0-service.rc \
-    vendor/sony/sm8150-common/proprietary/vendor/etc/init/vendor.qti.hardware.iop@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.iop@2.0-service.rc \
-    vendor/sony/sm8150-common/proprietary/vendor/etc/init/vendor.qti.hardware.perf@2.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.perf@2.2-service.rc \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/vendor.qti.hardware.qteeconnector@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.qteeconnector@1.0-service.rc \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/vendor.qti.hardware.sensorscalibrate@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.sensorscalibrate@1.0-service.rc \
@@ -528,21 +526,13 @@ PRODUCT_COPY_FILES += \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/vendor.somc.hardware.miscta@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.somc.hardware.miscta@1.0-service.rc \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/vendor.somc.hardware.modemswitcher@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.somc.hardware.modemswitcher@1.0-service.rc \
     vendor/sony/sm8150-common/proprietary/vendor/etc/init/vppservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vppservice.rc \
+    vendor/sony/sm8150-common/proprietary/vendor/etc/init/wfdvndservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wfdvndservice.rc \
     vendor/sony/sm8150-common/proprietary/vendor/etc/izat.conf:$(TARGET_COPY_OUT_VENDOR)/etc/izat.conf \
-    vendor/sony/sm8150-common/proprietary/vendor/etc/lm/AdaptLaunchFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/lm/AdaptLaunchFeature.xml \
-    vendor/sony/sm8150-common/proprietary/vendor/etc/lm/AppClassifierFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/lm/AppClassifierFeature.xml \
-    vendor/sony/sm8150-common/proprietary/vendor/etc/lm/GameOptimizationFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/lm/GameOptimizationFeature.xml \
     vendor/sony/sm8150-common/proprietary/vendor/etc/lowi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/lowi.conf \
     vendor/sony/sm8150-common/proprietary/vendor/etc/media_profiles.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles.xml \
     vendor/sony/sm8150-common/proprietary/vendor/etc/media_profiles_vendor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_vendor.xml \
     vendor/sony/sm8150-common/proprietary/vendor/etc/msm_irqbalance.conf:$(TARGET_COPY_OUT_VENDOR)/etc/msm_irqbalance.conf \
-    vendor/sony/sm8150-common/proprietary/vendor/etc/perf/commonresourceconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/commonresourceconfigs.xml \
-    vendor/sony/sm8150-common/proprietary/vendor/etc/perf/perfboostsconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/perfboostsconfig.xml \
-    vendor/sony/sm8150-common/proprietary/vendor/etc/perf/perfconfigstore.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/perfconfigstore.xml \
-    vendor/sony/sm8150-common/proprietary/vendor/etc/perf/targetconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/targetconfig.xml \
-    vendor/sony/sm8150-common/proprietary/vendor/etc/perf/targetresourceconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/targetresourceconfigs.xml \
     vendor/sony/sm8150-common/proprietary/vendor/etc/permissions/vendor-qti-hardware-sensorscalibrate.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/vendor-qti-hardware-sensorscalibrate.xml \
-    vendor/sony/sm8150-common/proprietary/vendor/etc/powerhint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.xml \
     vendor/sony/sm8150-common/proprietary/vendor/etc/qdcm_calib_data_Dual_Sharp_WQHD_cmd_mode_dsi_panel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_Dual_Sharp_WQHD_cmd_mode_dsi_panel.xml \
     vendor/sony/sm8150-common/proprietary/vendor/etc/qdcm_calib_data_Dual_Sharp_wqhd_video_mode_dsi_panel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_Dual_Sharp_wqhd_video_mode_dsi_panel.xml \
     vendor/sony/sm8150-common/proprietary/vendor/etc/qdcm_calib_data_Dual_nt35597_cmd_mode_dsi_truly_panel_without_DSC.xml.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_Dual_nt35597_cmd_mode_dsi_truly_panel_without_DSC.xml.xml \
@@ -899,7 +889,6 @@ PRODUCT_PACKAGES += \
     libbt-hidlclient \
     libbtnv \
     libc2d30_bltlib \
-    libcacao_common \
     libcamera_nn_stub \
     libcamxfdalgov7 \
     libcamxfdalgov8 \
@@ -956,16 +945,11 @@ PRODUCT_PACKAGES += \
     libmdsprpc \
     libmiscta \
     libmmosal_vendor \
-    libmmrtpdecoder_proprietary \
-    libmmrtpencoder_proprietary \
     libmulawdec \
     libnetmgr \
     libnpu \
     liboemcrypto \
     libops \
-    libperfconfig \
-    libperfgluelayer \
-    libperfioctl \
     libperipheral_client \
     libpfter \
     libprotobuf-c-idd \
@@ -986,9 +970,6 @@ PRODUCT_PACKAGES += \
     libqmi_legacy \
     libqmiservices \
     libqrtr \
-    libqti-perfd-client \
-    libqti-perfd \
-    libqti-util \
     libqtigef \
     libqtikeymaster4 \
     librebuffering \
@@ -1073,7 +1054,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.ims.rcsconfig@2.0 \
     vendor.qti.ims.rcsconfig@2.1 \
     vendor.qti.latency@2.0 \
-    vendor.qti.memory.pasrmanager@1.0 \
     vendor.semc.hardware.extlight-V1-ndk_platform \
     vendor.semc.system.idd@1.0 \
     vendor.somc.hardware.miscta@1.0_vendor \
@@ -1086,40 +1066,12 @@ PRODUCT_PACKAGES += \
     com.qtistatic.stats.af \
     com.qtistatic.stats.awb \
     com.qtistatic.stats.pdlib \
-    libexcal_ckb_service_plugin \
-    libexcal_color_ctrl_plugin \
-    libexcal_debug_display_plugin \
-    libexcal_exposure_ctrl_plugin \
-    libexcal_eye_stabilizer_plugin \
-    libexcal_flicker_detector_plugin \
-    libexcal_focus_stats_conv_plugin \
-    libexcal_food_comp_plugin \
-    libexcal_food_detector_plugin \
-    libexcal_fusion_comp_plugin \
-    libexcal_hdr_plugin \
-    libexcal_idt_ctrl_plugin \
-    libexcal_iq_ctrl_plugin \
-    libexcal_lens_ctrl_plugin \
-    libexcal_motion_detector_plugin \
-    libexcal_motion_estimation_plugin \
-    libexcal_multiframe_nr_plugin \
-    libexcal_object_detector_plugin \
-    libexcal_object_tracker_plugin \
-    libexcal_prc_image_conv_plugin \
-    libexcal_process_ctrl_plugin \
-    libexcal_raw_dump_plugin \
-    libexcal_scene_detector_plugin \
-    libexcal_snapshot_ctrl_plugin \
-    libexcal_splitter_plugin \
-    libexcal_stream_ctrl_plugin \
     libFileMux_proprietary \
     libSNPE \
     libadm \
     libadpcmdec \
-    libarcsoft_hdr_adapter \
     libarcsoft_low_light_hdr \
     libc++_shared \
-    libcacao_process_ctrl \
     libcppf \
     libfastcrc \
     libhalide_hexagon_host \
@@ -1127,55 +1079,35 @@ PRODUCT_PACKAGES += \
     libmm-hdcpmgr \
     libmmcamera_faceproc \
     libmmcamera_faceproc2 \
+    libmmrtpdecoder_proprietary \
+    libmmrtpencoder_proprietary \
     libmorpho_dual_camera \
     libmpbase \
     libsmwrapper \
     libsnpe_dsp_domains_v2 \
     libsomc_alfortlpserv \
-    libsomc_angelpie \
     libsomc_angelpie_impl \
-    libsomc_bordeaux \
     libsomc_bordeauxrsc \
-    libsomc_buttercake \
     libsomc_buttercakersc \
-    libsomc_camerahal \
-    libsomc_canele \
     libsomc_canelersc \
-    libsomc_cheesescone \
     libsomc_cheesesconersc \
-    libsomc_chokoballcmn \
     libsomc_chokoballkeymgr \
     libsomc_cornfrosty \
-    libsomc_financier \
     libsomc_financierrsc \
     libsomc_madeleine_core \
-    libsomc_marble \
     libsomc_marblersc \
-    libsomc_melonpan \
     libsomc_melonpanrsc \
-    libsomc_mln \
-    libsomc_mugichoco \
     libsomc_mugichocorsc \
-    libsomc_parisbrest \
     libsomc_parisbrestrsc \
     libsomc_pdnserv \
-    libsomc_pretzchoco \
     libsomc_pretzchocorsc \
-    libsomc_raisin \
-    libsomc_raisincl \
     libsomc_raisinclrsc \
     libsomc_raisinrsc \
-    libsomc_shortcake \
     libsomc_shortcakersc \
-    libsomc_soda \
     libsomc_soda_impl \
-    libsomc_spica \
     libsomc_spicarsc \
-    libsomc_sumomo \
     libsomc_sumomorsc \
-    libsomc_toppo \
     libsomc_topporsc \
-    libsomc_yummy \
     libsomc_yummyrsc \
     libsony_fooddetect \
     libsony_naruto \
@@ -1186,6 +1118,7 @@ PRODUCT_PACKAGES += \
     libwfdconfigutils_proprietary \
     libwfddisplayconfig_proprietary \
     libwfdhdcpcp \
+    libwfdhdcpservice_proprietary \
     libwfdmminterface_proprietary \
     libwfdmmservice_proprietary \
     libwfdmmsrc_proprietary \
@@ -1205,17 +1138,12 @@ PRODUCT_PACKAGES += \
     libznrwrapper \
     vendor.qti.hardware.wifidisplaysession@1.0_vendor \
     vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
-    vendor.somc.camera.device@3.2-impl \
-    vendor.somc.camera.device@3.3-impl \
-    vendor.somc.camera.device@3.4-impl \
     vendor.somc.hardware.camera.cacao@1.0 \
     vendor.somc.hardware.camera.cacao@2.0 \
     vendor.somc.hardware.camera.cacao@3.0 \
     vendor.somc.hardware.camera.cacao@3.1 \
-    vendor.somc.hardware.camera.cacao@3.2-impl \
     vendor.somc.hardware.camera.cacao@3.2 \
     vendor.somc.hardware.camera.device@1.0 \
-    vendor.somc.hardware.camera.provider@1.0 \
     com.qti.stats.localhistogram \
     com.qualcomm.qti.imscmservice@1.0_vendor \
     com.qualcomm.qti.imscmservice@2.0_vendor \
@@ -1245,8 +1173,6 @@ PRODUCT_PACKAGES += \
     libGPQTEEC_vendor \
     libGPTEE_vendor \
     libRbsFlow \
-    libadaptlaunch \
-    libappclassifier \
     libasn1cper \
     libasn1crt \
     libasn1crtx \
@@ -1262,7 +1188,6 @@ PRODUCT_PACKAGES += \
     libdisplayqos \
     libembmsservice \
     libets_teeclient_v2 \
-    libgameoptfeature \
     libgarden \
     libgarden_haltests_e2e \
     libgdtap \
@@ -1276,7 +1201,6 @@ PRODUCT_PACKAGES += \
     libizat_core \
     libjnihelper \
     liblbs_core \
-    liblearningmodule \
     libloadalgo_stub \
     libloc_api_v02 \
     libloc_socket \
@@ -1285,8 +1209,6 @@ PRODUCT_PACKAGES += \
     liblowi_client \
     liblowi_wifihal \
     liblqe \
-    libmeters-ns \
-    libmeters \
     libminkdescriptor \
     libminksocket \
     libnetmgr_common \
@@ -1302,8 +1224,6 @@ PRODUCT_PACKAGES += \
     libqdma_file_agent \
     libqseed3 \
     libqsocket \
-    libqti-iopd-client \
-    libqti-iopd \
     librcc \
     libril-qc-hal-qmi \
     libril-qc-logger \
@@ -1352,8 +1272,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.cvp@1.0 \
     vendor.qti.hardware.embmssl@1.0-adapter-helper \
     vendor.qti.hardware.embmssl@1.0 \
-    vendor.qti.hardware.iop@1.0 \
-    vendor.qti.hardware.iop@2.0 \
     vendor.qti.hardware.qseecom@1.0_vendor \
     vendor.qti.hardware.radio.am@1.0 \
     vendor.qti.hardware.radio.ims@1.0 \
@@ -1416,31 +1334,9 @@ PRODUCT_PACKAGES += \
     libdpmfdmgr \
     libdpmframework \
     libdpmtcm \
-    libmmosal \
-    libmmparser_lite \
-    libmmrtpdecoder \
-    libmmrtpencoder \
-    libwfdclient \
-    libwfdcommonutils \
-    libwfdconfigutils \
-    libwfddisplayconfig \
-    libwfdmminterface \
-    libwfdmmsink \
-    libwfdrtsp \
-    libwfdsinksm \
-    libwfduibcinterface \
-    libwfduibcsink \
-    libwfduibcsinkinterface \
-    libwfduibcsrc \
-    libwfduibcsrcinterface \
     vendor.qti.diaghal@1.0 \
     vendor.qti.hardware.audiohalext@1.0 \
     vendor.qti.hardware.tui_comm@1.0 \
-    com.qualcomm.qti.wifidisplayhal@1.0 \
-    libwfdavenhancements \
-    libwfdmmsrc_system \
-    libwfdservice \
-    vendor.qti.hardware.wifidisplaysession@1.0 \
     com.qualcomm.qti.imscmservice@1.0 \
     com.qualcomm.qti.imscmservice@2.0 \
     com.qualcomm.qti.imscmservice@2.1 \
@@ -1458,8 +1354,28 @@ PRODUCT_PACKAGES += \
     lib-imsvtutils \
     libimscamera_jni \
     libimsmedia_jni \
+    libmmosal \
+    libmmparser_lite \
+    libmmrtpdecoder \
+    libmmrtpencoder \
     libsdm-disp-apis.qti \
+    libwfdavenhancements \
+    libwfdclient \
+    libwfdcommonutils \
+    libwfdconfigutils \
+    libwfddisplayconfig \
+    libwfdmminterface \
+    libwfdmmsink \
+    libwfdmmsrc_system \
     libwfdnative \
+    libwfdrtsp \
+    libwfdservice \
+    libwfdsinksm \
+    libwfduibcinterface \
+    libwfduibcsink \
+    libwfduibcsinkinterface \
+    libwfduibcsrc \
+    libwfduibcsrcinterface \
     vendor.display.color@1.0 \
     vendor.qti.hardware.data.cne.internal.api@1.0 \
     vendor.qti.hardware.data.cne.internal.constants@1.0 \
@@ -1470,6 +1386,8 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.iwlan@1.0 \
     vendor.qti.hardware.data.qmi@1.0 \
     vendor.qti.hardware.qseecom@1.0 \
+    vendor.qti.hardware.wifidisplaysession@1.0 \
+    vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk \
     vendor.qti.ims.callinfo@1.0 \
     vendor.qti.ims.rcsconfig@1.0 \
     vendor.qti.ims.rcsconfig@1.1 \
@@ -1537,8 +1455,6 @@ PRODUCT_PACKAGES += \
     vendor.display.color@1.0-service \
     vendor.qti.esepowermanager@1.1-service \
     vendor.qti.hardware.capabilityconfigstore@1.0-service \
-    vendor.qti.hardware.iop@2.0-service \
-    vendor.qti.hardware.perf@2.2-service \
     vendor.qti.hardware.qseecom@1.0-service \
     vendor.qti.hardware.qteeconnector@1.0-service \
     vendor.qti.hardware.sensorscalibrate@1.0-service \
@@ -1550,7 +1466,6 @@ PRODUCT_PACKAGES += \
     vendor.semc.hardware.extlight-service.somc \
     vendor.semc.hardware.secd@1.0-service \
     vendor.semc.system.idd@1.0-service \
-    vendor.somc.hardware.camera.provider@1.0-service \
     vendor.somc.hardware.miscta@1.0-service \
     vendor.somc.hardware.modemswitcher@1.0-service \
     iddd \
@@ -1602,6 +1517,7 @@ PRODUCT_PACKAGES += \
     tloc_daemon \
     vendor.qti.hardware.soter@1.0-provision \
     vppservice \
+    wfdvndservice \
     wifidisplayhalservice \
     wvkbd \
     xtra-daemon \
